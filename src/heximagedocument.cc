@@ -25,7 +25,7 @@ HexDocument::HexDocument(bool darkMode, QObject *parent)
   _lineFormat.setBottomMargin(0);
   _lineFormat.setNonBreakableLines(true);
 
-  _baseFormat.setFontFamilies({"monospace"});
+  _baseFormat.setFontFamilies({"DejaVuSansMono", "monospace"});
   _baseFormat.setFontFixedPitch(true);
   _baseFormat.setFontPointSize(10);
 

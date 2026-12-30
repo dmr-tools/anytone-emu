@@ -110,6 +110,13 @@ qt_add_resources(anytone-emu-gui "dictionary"
   BASE "${CMAKE_SOURCE_DIR}/shared"
   FILES "${CMAKE_SOURCE_DIR}/shared/dictionary.json")
 
+qt_add_resources(anytone-emu-gui "fonts"
+  PREFIX "/fonts"
+  BASE "${CMAKE_SOURCE_DIR}/shared"
+  FILES "${CMAKE_SOURCE_DIR}/shared/fonts/DejaVuSansMono.ttf"
+        "${CMAKE_SOURCE_DIR}/shared/fonts/DejaVuSansMono-Bold.ttf"
+        "${CMAKE_SOURCE_DIR}/shared/fonts/DejaVuSansMono-Oblique.ttf"
+        "${CMAKE_SOURCE_DIR}/shared/fonts/DejaVuSansMono-BoldOblique.ttf")
 
 target_link_libraries(anytone-emu-gui PRIVATE Qt6::Widgets Qt6::SerialPort ${Hunspell_LIBRARIES}
   libanytone-emu anytone-emu-anytone anytone-emu-opengd77 anytone-emu-radtel anytone-emu-md32uv)

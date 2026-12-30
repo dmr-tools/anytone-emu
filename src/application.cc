@@ -5,6 +5,7 @@
 #include "spellchecker.hh"
 #include <QIcon>
 
+#include <qfontdatabase.h>
 
 Application::Application(int &argc, char *argv[])
   : QApplication(argc, argv), _collection(new Collection(this)), _catalog(), _device(nullptr),
@@ -15,6 +16,11 @@ Application::Application(int &argc, char *argv[])
   setOrganizationDomain("dmr-tools.github.io");
   setApplicationName("anytone-emu-gui");
   setApplicationVersion(PROJECT_VERSION);
+
+  QFontDatabase::addApplicationFont(":/fonts/DejaVuSansMono.ttf");
+  QFontDatabase::addApplicationFont(":/fonts/DejaVuSansMono-Bold.ttf");
+  QFontDatabase::addApplicationFont(":/fonts/DejaVuSansMono-Oblique.ttf");
+  QFontDatabase::addApplicationFont(":/fonts/DejaVuSansMono-BoldOblique.ttf");
 }
 
 
